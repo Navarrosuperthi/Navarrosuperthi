@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Júnior`**
 
-Me chamo Thiago, tenho 17 anos. Estou na reta final do meu ensino médio técnico em Desenvolvimento de Sistemas, na E.E Parque Marajoara II, e do Curso Técnico em Mecatrônica na Etec Júlio de Mesquita, também realizando o curso Técnico de Desenvolvimento de Sistemas no SENAI Mecatrônica. Atualmente, tenho a fluência em Inglês de diferencial, e estou em busca de uma primeira vaga de emprego na região de SP, para dar iniciação a minha carreira profissional no mercado de trabalho.
+Me chamo Thiago, tenho 18 anos. Conclui meu ensino médio técnico em Desenvolvimento de Sistemas, na E.E Parque Marajoara II, e o Curso Técnico em Mecatrônica na Etec Júlio de Mesquita, também realizando o curso Técnico de Desenvolvimento de Sistemas no SENAI Mecatrônica e cursando Engenharia de Softawre na Universidade São Judas Tadeu. Atualmente, tenho Inglês avançado de diferencial, e estou em busca de uma primeira oportunidade de emprego, para dar iniciação a minha carreira profissional no mercado de trabalho.
 
 ---
 
